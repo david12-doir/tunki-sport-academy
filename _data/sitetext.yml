@@ -87,42 +87,12 @@ en: &DEFAULT_EN
         url: https://github.com/raviriley/agency-jekyll-theme
         logo: assets/img/clients/creative-market.jpg
 
-  team:
-    title: "OUR AMAZING TEAM"
-    text: "Lorem ipsum dolor sit amet consectetur."
-    subtext: Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut eaque, laboriosam veritatis, quos non quis ad perspiciatis, totam corporis ea, alias ut unde. **Markdown** supported.
-    section: team
-    people:
-      - name: "Kay Garland"
-        role: "Lead Designer"
-        image: assets/img/team/500x500.jpg
-        social:
-          - url: https://twitter.com
-            icon: fab fa-twitter
-          - url: https://facebook.com
-            icon: fab fa-facebook-f
-          - url: https://linkedin.com
-            icon: fab fa-linkedin-in
-      - name: "Larry Parker"
-        role: "Lead Marketer"
-        image: assets/img/team/2.jpg
-        social:
-          - url: https://twitter.com
-            icon: fab fa-twitter
-          - url: https://facebook.com
-            icon: fab fa-facebook-f
-          - url: https://linkedin.com
-            icon: fab fa-linkedin-in
-      - name: "Diana Perterson"
-        role: "Lead Developer"
-        image: assets/img/team/500x500.jpg
-        social:
-          - url: https://twitter.com
-            icon: fab fa-twitter
-          - url: https://facebook.com
-            icon: fab fa-facebook-f
-          - url: https://linkedin.com
-            icon: fab fa-linkedin-in
+team:
+  title: "Nuestra academia"
+  text: "Pasión, disciplina y trabajo en equipo."
+  subtext: "En TUNKI SPORTS ACADEMY promovemos la formación deportiva mediante el vóley. Trabajamos para desarrollar el talento, la confianza y los valores de nuestros deportistas."
+  section: team
+  people: []
 
   contact:
     title: "Contáctanos"
@@ -141,13 +111,15 @@ en: &DEFAULT_EN
 
   footer:
     legal: "Política de privacidad"
-    social:
-      - url: https://facebook.com
-        icon: "fab fa-facebook-f"
-      - url: https://instagram.com
-        icon: "fab fa-instagram"
-      - url: https://tiktok.com
-        icon: "fab fa-tiktok"
+social:
+  - url: "https://www.facebook.com/profile.php?id=61596457704594"
+    icon: "fab fa-facebook-f"
+  - url: "https://www.instagram.com/tunki_sports_academy/"
+    icon: "fab fa-instagram"
+  - url: "https://www.tiktok.com/@tunki_cayllahua"
+    icon: "fab fa-tiktok"
+  - url: "https://wa.me/51912688967"
+    icon: "fab fa-whatsapp"
 
 en-001: #English (World)
   <<: *DEFAULT_EN
@@ -439,17 +411,15 @@ es: &DEFAULT_ES
 
   footer:
     legal: "Política de Privacidad"
-    social:
-      - url: https://twitter.com
-        icon: "fab fa-twitter"
-      - url: https://facebook.com
-        icon: "fab fa-facebook-f"
-      - url: https://linkedin.com
-        icon: "fab fa-linkedin-in"
-      - url: https://github.com/raviriley/agency-jekyll-theme
-        icon: "fab fa-github"
-      - url: https://instagram.com
-        icon: "fab fa-instagram"
+social:
+  - url: "https://www.facebook.com/profile.php?id=61596457704594"
+    icon: "fab fa-facebook-f"
+  - url: "https://www.instagram.com/tunki_sports_academy/"
+    icon: "fab fa-instagram"
+  - url: "https://www.tiktok.com/@tunki_cayllahua"
+    icon: "fab fa-tiktok"
+  - url: "https://wa.me/51912688967"
+    icon: "fab fa-whatsapp"
 
 es-419: #Spanish (Latin America and the Caribbean)
   <<: *DEFAULT_ES
