@@ -396,7 +396,7 @@ es: &DEFAULT_ES
 
   contact:
     title: "Contáctenos"
-    text: "Lorem ipsum or call 123456789"
+    text: "¿Quieres aprender vóley? Escríbenos al WhatsApp 912688967."
     section: contacto
     name: "Nombre*"
     name-validation: "Por favor ingrese su nombre."
@@ -499,8 +499,8 @@ de: &DEFAULT_DE
           icon: fas fa-users
 
   portfolio:
-    title: "Portfolio"
-    text: "Lorem ipsum dolor sit amet consectetur."
-    section: Portfolio
-    closebutton: "Schließen"
+    title: "Nuestra galería"
+    text: "Conoce nuestros entrenamientos, actividades y momentos deportivos."
+    section: galeria
+    closebutton: "Cerrar"
 
