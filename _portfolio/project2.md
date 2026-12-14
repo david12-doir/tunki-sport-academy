@@ -1,13 +1,13 @@
 ---
 title: "Formación deportiva"
 subtitle: "Disciplina, esfuerzo y superación."
-image: assets/img/portfolio/06-thumbnail.jpg
+image: assets/img/portfolio/entrenamiento3.jpeg
 alt: "Formación deportiva"
 
 caption:
   title: "Formación deportiva"
-  subtitle: "TUNKI SPORT ACADEMY"
-  thumbnail: assets/img/portfolio/06-thumbnail.jpg
+  subtitle: "TUNKI SPORTS ACADEMY"
+  thumbnail: assets/img/portfolio/entrenamiento3.jpeg
 ---
 
-En TUNKI SPORT ACADEMY impulsamos el talento, la confianza y el desarrollo de nuestros deportistas.
+En TUNKI SPORTS ACADEMY impulsamos el talento, la confianza y el desarrollo de nuestros deportistas.
