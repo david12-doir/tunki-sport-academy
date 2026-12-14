@@ -31,10 +31,11 @@ en: &DEFAULT_EN
         desc: "Entrenamiento, recreación y pasión por el vóley."
         icon: fas fa-users
   portfolio:
-    title: "Portfolio"
-    text: "Lorem ipsum dolor sit amet consectetur."
+    title: "Nuestra galería"
+    text: "Conoce nuestros entrenamientos, actividades y momentos deportivos."
     section: portfolio
-    closebutton: "Close Project"
+    closebutton: "Cerrar proyecto"
+
 
   timeline:
     title: "Nuestra trayectoria"
