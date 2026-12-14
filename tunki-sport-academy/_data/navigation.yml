@@ -1,0 +1,28 @@
+ 
+en: &DEFAULT_EN
+  nav:
+    - title: "Inicio"
+      url: /
+    - title: "Categorías"
+      section: services
+    - title: "Nosotros"
+      section: about
+    - title: "Contacto"
+      section: contact
+
+es: &DEFAULT_ES
+  nav:
+    - title: "Inicio"
+      url: /
+    - title: "Categorías"
+      section: services
+    - title: "Nosotros"
+      section: about
+    - title: "Contacto"
+      section: contact
+
+es-PE:
+  <<: *DEFAULT_ES
+
+es-419:
+  <<: *DEFAULT_ES
