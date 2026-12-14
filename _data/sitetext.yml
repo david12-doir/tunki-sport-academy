@@ -37,36 +37,31 @@ en: &DEFAULT_EN
     closebutton: "Close Project"
 
   timeline:
-    title: "Timeline"
-    text: "Lorem ipsum timeline"
+    title: "Nuestra trayectoria"
+    text: "Formando deportistas con pasión y disciplina."
     section: timeline
-    # left is the default
-    #start_align: "left"
     events:
-      - title: "Our Humble Beginnings"
-        year: "2009-2011"
-        desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt ut voluptatum eius sapiente, totam reiciendis temporibus qui quibusdam, recusandae sit vero unde, sed, incidunt et ea quo dolore laudantium consectetur!"
+      - title: "Nuestros inicios"
+        year: "2025"
+        desc: "Nacimos con el propósito de promover el deporte y brindar oportunidades de formación deportiva a niños y jóvenes."
         image: assets/img/timeline/1.jpg
-        alt:
-      - title: "An Agency is Born"
-        year: "March 2011"
-        desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt ut voluptatum eius sapiente, totam reiciendis temporibus qui quibusdam, recusandae sit vero unde, sed, incidunt et ea quo dolore laudantium consectetur!"
+        alt: "Inicios de Tunki Sports Academy"
+      - title: "Formación deportiva"
+        year: "2026"
+        desc: "Impulsamos el aprendizaje del vóley mediante entrenamientos, disciplina y trabajo en equipo."
         image: assets/img/timeline/2.jpg
-        alt:
-      - title: "Jekyll Theme is created"
-        year: "2019"
-        desc: "Ravi Riley converted Agency, a Bootstrap-based theme, into a Jekyll theme. The Jekyll theme can be installed as a Ruby gem, or remotely. For more information, visit the documentation."
+        alt: "Entrenamientos deportivos"
+      - title: "Crecemos juntos"
+        year: "2026"
+        desc: "Seguimos fortaleciendo nuestras actividades deportivas y formando nuevos talentos."
         image: assets/img/timeline/3.jpg
-        alt: image alt text
-      - title: "Title"
-        year: "2009-2011"
-        desc: "Your description here, **Markdown** is fully supported."
+        alt: "Formación de deportistas"
+      - title: "Verano 2027"
+        year: "2027"
+        desc: "Nos preparamos para recibir a nuevos alumnos y seguir formando deportistas en nuestra academia."
         image: assets/img/timeline/4.jpg
-        alt:
-        # you can enforce the alignment
-        align: right
-    end: "Be Part <br> of Our <br> Story!"
-
+        alt: "Academia de vóley"
+    end: "¡Sé parte de nuestra historia!"
   about:
     title: "Sobre nosotros"
     text: "Nuestra historia"
@@ -538,95 +533,3 @@ de: &DEFAULT_DE
     section: Portfolio
     closebutton: "Schließen"
 
-  timeline:
-    title: "Geschichte"
-    text: "Lorem ipsum timeline"
-    section: Geschichte
-    # left is the default
-    #start_align: "left"
-    events:
-      - title: "Unsere Anfänge"
-        year: "2009-2011"
-        desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt ut voluptatum eius sapiente, totam reiciendis temporibus qui quibusdam, recusandae sit vero unde, sed, incidunt et ea quo dolore laudantium consectetur!"
-        image: assets/img/timeline/1.jpg
-        alt:
-      - title: "Gründung der Firma"
-        year: "März 2011"
-        desc: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Sunt ut voluptatum eius sapiente, totam reiciendis temporibus qui quibusdam, recusandae sit vero unde, sed, incidunt et ea quo dolore laudantium consectetur!"
-        image: assets/img/timeline/2.jpg
-        alt:
-      - title: "Das Jekyll-Thema wurde erstellt"
-        year: "2019"
-        desc: "Ravi Riley wandelte Agency, ein auf Bootstrap basierendes Thema, in ein Jekyll-Thema um. Man kann das Jekyll-Thema als Ruby-Gem oder remotely installieren. Für mehr Informationen, schauen Sie sich die Dokumentation an."
-        image: assets/img/timeline/3.jpg
-        alt: Bildbeschreibung
-      - title: "Titel"
-        year: "2009-2011"
-        desc: "Hier können Sie etwas mit **Markdown** einfügen."
-        image: assets/img/timeline/4.jpg
-        alt:
-        # you can enforce the alignment
-        align: right
-    end: "Seien Sie <br> Teil unserer <br> Geschichte!"
-
-    about:
-      title: "Über uns"
-      text: "Unsere Geschichte."
-      body: "Lorem ipsum dolor sit amet, consectetur adipisicing elit. Aut eaque, laboriosam veritatis, quos non quis ad perspiciatis, totam corporis ea, alias ut unde. **Markdown** supported."
-      section: Ueber
-
-  clients:
-    section: clientes
-    max-height: 100px
-    horizontal-scrolling: ""
-    list: []
-
-  team:
-    title: "UNSER TEAM"
-    text: "Unser engagiertes Team."
-    section: team
-    people: []
-
-    contact:
-      title: "Kontakt"
-      text: "Kontaktieren Sie uns."
-      section: Kontakt
-      name: "Name*"
-      name-validation: "Geben Sie einen Namen ein."
-      email: "E-Mail*"
-      email-validation: "Geben Sie Ihre E-Mail-Addresse ein."
-      phone: "Telefonnummer*"
-      phone-validation: "Geben Sie Ihre Telefonnummer ein."
-      message: "Nachricht*"
-      message-validation: "Schreiben Sie etwas..."
-      subject: "Kontakt-Formular Bestätigung"
-      submit: "Nachricht absenden"
-
-  footer:
-    legal: "Datenschutzerklärung"
-    social:
-      - url: https://twitter.com
-        icon: "fab fa-twitter"
-      - url: https://facebook.com
-        icon: "fab fa-facebook-f"
-      - url: https://linkedin.com
-        icon: "fab fa-linkedin-in"
-      - url: https://github.com/raviriley/agency-jekyll-theme
-        icon: "fab fa-github"
-      - url: https://instagram.com
-        icon: "fab fa-instagram"
-
-de-AT: #German (Austria)
-  <<: *DEFAULT_DE
-de-BE: #German (Belgium)
-  <<: *DEFAULT_DE
-de-CH: #German (Switzerland)
-  <<: *DEFAULT_DE
-de-DE: #German (Germany)
-  <<: *DEFAULT_DE
-de-IT: #German (Italy)
-  <<: *DEFAULT_DE
-de-LI: #German (Liechtenstein)
-  <<: *DEFAULT_DE
-de-LU: #German (Luxembourg)
-  <<: *DEFAULT_DE
